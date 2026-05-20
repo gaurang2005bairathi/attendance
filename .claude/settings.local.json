@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"c:\\\\Users\\\\Admin\\\\Desktop\\\\attendance\"; Start-Process powershell -ArgumentList \"-NoProfile -Command `\"cd 'c:\\\\Users\\\\Admin\\\\Desktop\\\\attendance'; npm run dev`\"\" -WindowStyle Normal; Start-Sleep -Seconds 4; Write-Host \"Dev server started\")"
+    ]
+  }
+}
